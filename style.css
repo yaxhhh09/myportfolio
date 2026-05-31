@@ -1,0 +1,228 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#050816;
+    color:white;
+    font-family:'Orbitron', sans-serif;
+    overflow-x:hidden;
+}
+
+/* Navbar */
+
+.navbar{
+    padding:20px 0;
+}
+
+.navbar-brand{
+    font-size:30px;
+    font-weight:bold;
+}
+
+.nav-link{
+    color:white !important;
+    margin-left:20px;
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    color:#00ffff !important;
+}
+
+/* Hero */
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+}
+
+.hero h1{
+    font-size:70px;
+    font-weight:700;
+}
+
+.hero p{
+    margin:20px 0;
+    color:#cccccc;
+    font-size:18px;
+}
+
+.main-title{
+    font-size:75px;
+    font-weight:700;
+    color:#ffffff;
+    letter-spacing:4px;
+    line-height:1.1;
+    position:relative;
+}
+
+/* Underline Effect */
+
+.main-title::after{
+
+    content:"";
+
+    width:120px;
+    height:4px;
+
+    background:#00ffff;
+
+    position:absolute;
+
+    left:0;
+    bottom:-15px;
+
+    border-radius:20px;
+
+}
+
+/* Button */
+
+.btn-neon{
+    background:transparent;
+    border:2px solid #00ffff;
+    color:#00ffff;
+    padding:12px 30px;
+    border-radius:30px;
+    margin-top:20px;
+    transition:0.3s;
+}
+
+.btn-neon:hover{
+    background:#00ffff;
+    color:black;
+    box-shadow:0 0 20px #00ffff;
+}
+
+/* Image */
+
+.hero-img{
+    width:350px;
+    animation:float 3s ease-in-out infinite;
+}
+
+/* Cards */
+
+.cyber-card{
+    background:#0d1326;
+    border:1px solid #00ffff;
+    padding:30px;
+    border-radius:20px;
+    transition:0.3s;
+    box-shadow:0 0 15px rgba(0,255,255,0.2);
+}
+
+.cyber-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px #00ffff;
+}
+
+.cyber-card h2{
+    margin-bottom:20px;
+    color:#00ffff;
+}
+
+/* Footer */
+
+footer{
+    color:#777;
+}
+
+/* Floating Animation */
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-20px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    .hero{
+        text-align:center;
+        padding-top:50px;
+    }
+
+    .hero h1{
+        font-size:45px;
+    }
+
+    .hero-img{
+        width:250px;
+        margin-top:40px;
+    }
+
+}
+/* Prank Screen */
+
+.hack-screen{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:black;
+    color:red;
+    text-align:center;
+    font-family:'Orbitron', sans-serif;
+}
+
+.hack-screen h1{
+    font-size:60px;
+    animation:blink 1s infinite;
+}
+
+.hack-screen h2{
+    margin-top:20px;
+    color:#00ff99;
+}
+
+.small-text{
+    margin-top:20px;
+    color:white;
+}
+
+.btn-reload{
+    margin-top:30px;
+    padding:12px 30px;
+    border:none;
+    background:#00ffff;
+    color:black;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+/* Blink Animation */
+
+@keyframes blink{
+
+    0%{
+        opacity:1;
+    }
+
+    50%{
+        opacity:0;
+    }
+
+    100%{
+        opacity:1;
+    }
+
+}
